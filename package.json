@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "\"Tahoe\": a macOS-style desktop with liquid glass, Dock, Mission Control and Launchpad in the browser (fan-made, not affiliated with Apple)",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/MacOSDemo/",
+  "homepage": "https://mechtafork.github.io/MacOSDemo/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/MacOSDemo.git"
+    "url": "git+https://github.com/MechtaFork/MacOSDemo.git"
   },
   "scripts": {
     "test": "playwright test",
